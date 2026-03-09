@@ -1,0 +1,16 @@
+{
+  "name": "alerto-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "hi-base32": "^0.5.1",
+    "firebase-admin": "^12.3.0"
+  }
+}
